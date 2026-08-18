@@ -1,0 +1,3 @@
+split() - divide every word ['fly', 'me', 'to', 'the', 'moon']
+s.sprit() - remove or delete extra space 
+len - count of each word ( word-4 )

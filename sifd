@@ -1,0 +1,5 @@
+# Repeat slogan 500 times
+
+for i in range(500):
+    print("“🗳️ VOTE FOR SAI SIDDESHWAR 💫”")
+    print("“💻 BUILD A BETTER WEB 🌐”\n")
